@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-10T18:12:42Z",
+  "generatedAt": "2026-12-11T09:45:37Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -968,9 +968,49 @@
   ],
   "failed": [
     {
+      "ingredient": "Ayran",
+      "unit": "ml",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
       "ingredient": "Balık fileto",
       "unit": "g",
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+    },
+    {
+      "ingredient": "Beyaz peynir / lor",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Bulgur",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Ceviz içi",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Domates",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Domates salçası",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Havuç",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Haşlanmış mısır",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     },
     {
       "ingredient": "Hindi / tavuk kıyma",
@@ -993,6 +1033,36 @@
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
+      "ingredient": "Kaşar / beyaz peynir",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kuru barbunya",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kuru fasulye",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kuru nohut",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kuru soğan",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kırmızı mercimek",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
       "ingredient": "Limon",
       "unit": "adet",
       "reason": "güvenli eşleşme bulunamadı: paket/birim bilgisi okunamadı"
@@ -1001,6 +1071,36 @@
       "ingredient": "Lor / labne",
       "unit": "g",
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+    },
+    {
+      "ingredient": "Mevsim meyvesi",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Mevsim sebzesi",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Patates",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Pirinç",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Salata malzemesi",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Salatalık",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     },
     {
       "ingredient": "Sarımsak",
@@ -1023,19 +1123,94 @@
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
+      "ingredient": "Tavuk göğüs",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Tavuk göğüs / but eti",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
       "ingredient": "Taze fasulye",
       "unit": "g",
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
+      "ingredient": "Yağsız dana kuşbaşı",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yağsız dana kıyma",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yeşil biber",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yeşil mercimek",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yeşillik",
+      "unit": "demet",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yoğurt",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Yumurta",
+      "unit": "adet",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Zeytin",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: eşleşme grubu eksik: zeytin"
+    },
+    {
+      "ingredient": "Zeytinyağı",
+      "unit": "ml",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
       "ingredient": "Çiğ badem/fındık/ceviz",
       "unit": "g",
       "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+    },
+    {
+      "ingredient": "İnce bulgur",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Kaymak",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Bal",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+    },
+    {
+      "ingredient": "Reçel",
+      "unit": "g",
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     }
   ],
   "source": "https://www.sokmarket.com.tr/",
   "matchPolicy": "catalog-strict-v0.4.3",
   "liveCount": 40,
-  "failedCount": 13,
+  "failedCount": 48,
   "policy": "Önce resmi ŞOK kategori sayfalarından aday bulur; sonra ürün detay sayfasında ad, paket birimi ve fiyatı doğrular. Emin değilse eski kayıt korunur."
 }
