@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-11T09:45:37Z",
+  "generatedAt": "2026-12-12T04:13:19Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1005,7 +1005,7 @@
     {
       "ingredient": "Havuç",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Haşlanmış mısır",
