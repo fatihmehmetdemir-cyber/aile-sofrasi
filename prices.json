@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-15T14:43:22Z",
+  "generatedAt": "2026-12-16T07:24:23Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1100,7 +1100,7 @@
     {
       "ingredient": "Salatalık",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     },
     {
       "ingredient": "Sarımsak",
