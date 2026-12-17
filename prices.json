@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-17T09:59:30Z",
+  "generatedAt": "2026-12-17T17:14:55Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1060,7 +1060,7 @@
     {
       "ingredient": "Kırmızı mercimek",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Limon",
