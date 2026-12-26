@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-25T23:27:57Z",
+  "generatedAt": "2026-12-26T10:00:32Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1065,7 +1065,7 @@
     {
       "ingredient": "Limon",
       "unit": "adet",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: paket/birim bilgisi okunamadı"
     },
     {
       "ingredient": "Lor / labne",
