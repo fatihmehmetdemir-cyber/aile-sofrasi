@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-26T10:00:32Z",
+  "generatedAt": "2026-12-26T16:52:39Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1115,12 +1115,12 @@
     {
       "ingredient": "Tam buğday / çavdar ekmeği",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Tam buğday galeta / ekmek içi",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Tavuk göğüs",
@@ -1145,7 +1145,7 @@
     {
       "ingredient": "Yağsız dana kıyma",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Yeşil biber",
