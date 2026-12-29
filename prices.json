@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2026-12-28T11:31:17Z",
+  "generatedAt": "2026-12-29T00:13:48Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -1085,7 +1085,7 @@
     {
       "ingredient": "Patates",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Pirinç",
@@ -1145,7 +1145,7 @@
     {
       "ingredient": "Yağsız dana kıyma",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
+      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
     },
     {
       "ingredient": "Yeşil biber",
