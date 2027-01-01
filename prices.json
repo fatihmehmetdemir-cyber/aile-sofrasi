@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "retailer": "ŞOK / Cepte ŞOK",
-  "generatedAt": "2027-01-01T11:05:52Z",
+  "generatedAt": "2027-01-01T18:53:15Z",
   "lastSuccessfulAt": "2026-12-10T18:12:42Z",
   "locationScope": "cepte-sok-online",
   "quotes": [
@@ -995,7 +995,7 @@
     {
       "ingredient": "Domates",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     },
     {
       "ingredient": "Domates salçası",
@@ -1025,7 +1025,7 @@
     {
       "ingredient": "Karışık yeşillik",
       "unit": "g",
-      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+      "reason": "güvenli eşleşme bulunamadı: paket/birim bilgisi okunamadı"
     },
     {
       "ingredient": "Karışık çorbalık sebze",
@@ -1160,7 +1160,7 @@
     {
       "ingredient": "Yeşillik",
       "unit": "demet",
-      "reason": "güvenli eşleşme bulunamadı: uygun ürün yok"
+      "reason": "güvenli eşleşme bulunamadı: ürün başlık alanında fiyat okunamadı"
     },
     {
       "ingredient": "Yoğurt",
